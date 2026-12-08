@@ -1,0 +1,20 @@
+{
+  "name": "pydbapi",
+  "package": "pydbapi",
+  "version": "1.0.0",
+  "title": "مكتبة pydbapi — مكتبة pydbapi للغة APL للغة APL",
+  "description": "مكتبة pydbapi للغة APL. كلمات عربية للغة APL تلف حزمة pydbapi.",
+  "entry": "pydbapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydbapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydbapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydbapi"
+}
