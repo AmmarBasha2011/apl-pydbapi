@@ -3,7 +3,7 @@
  "package": "pydbapi",
  "version": "1.0.0",
  "title": "مكتبة pydbapi للغة APL",
- "description": "مكتبة pydbapi للغة APL. كلمات عربية للغة APL تلف حزمة pydbapi.",
+ "description": "واجهة موحّدة لقواعد البيانات بأسماء عربية: MySQL وRedshift وSQLite.",
  "entry": "pydbapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
