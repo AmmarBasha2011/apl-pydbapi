@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pydbapi للغة APL
 
 مكتبة pydbapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pydbapi`.
